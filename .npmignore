@@ -1,0 +1,45 @@
+# Source files
+src/
+test/
+__tests__/
+*.test.ts
+*.spec.ts
+
+# Build files
+build.js
+tsconfig*.json
+eslint.config.mjs
+
+# Development files
+.git/
+.gitignore
+.prettierrc
+coverage/
+.nyc_output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation (keep README.md, ignore others)
+PUBLISH_GUIDE.md
+QUICK_PUBLISH.md
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Temporary
+.temp/
+.tmp/
+dist-esm/
+

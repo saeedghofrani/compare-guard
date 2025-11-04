@@ -9,13 +9,13 @@ if (fs.existsSync('dist')) {
 
 // Build CommonJS
 console.log('Building CommonJS...');
-execSync('tsc -p tsconfig.build.json --module commonjs --outDir dist', {
+execSync('tsc -p tsconfig.build.json --module commonjs --moduleResolution node --resolvePackageJsonExports false --outDir dist', {
   stdio: 'inherit',
 });
 
 // Build ESM to temp directory
 console.log('Building ESM...');
-execSync('tsc -p tsconfig.build.json --module ES2020 --outDir dist-esm', {
+execSync('tsc -p tsconfig.build.json --module ES2020 --moduleResolution node --resolvePackageJsonExports false --outDir dist-esm', {
   stdio: 'inherit',
 });
 

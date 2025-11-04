@@ -42,8 +42,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/compare-guard.git"
+    "url": "https://github.com/saeedghofrani/compare-guard.git"
   },
+  "bugs": {
+    "url": "https://github.com/saeedghofrani/compare-guard/issues"
+  },
+  "homepage": "https://github.com/saeedghofrani/compare-guard#readme",
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
     "@eslint/js": "^9.18.0",
